@@ -295,7 +295,7 @@ h2 {
 .sub-category-grid {
     display: grid;
 	padding: 8px;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     grid-template-areas:
         "header-category header-category header-category"
         "content-category-1 content-category-2 content-category-3";
@@ -303,6 +303,7 @@ h2 {
 	background-color: #D3E8DC;
 	border-radius: 16px;
 	min-width: 0;
+	font-size: clamp(0.875rem, 1vw, 1.1rem);
 }
 
 .category-grid {
@@ -513,13 +514,13 @@ footer {
 	gap: 16px;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1340px) {
 	.topbar {
 		min-height: 72px;
 	}
 
 	.wrap {
-		width: min(100% - 28px, 760px);
+		width: min(100% - 32px, 1000px);
 	}
 
 	nav {
@@ -553,8 +554,14 @@ footer {
 	}
 
 	.category-grid {
-		grid-template-columns: repeat(1, 1fr);
+		justify-content: center;
+		grid-template-columns: repeat(2, 1fr);
+		font-size: clamp(0.4rem, 0.45vw, 0.5rem);
 	}
+
+	.sub-category-grid:has(> :nth-child(odd):last-child) {
+		justify-content: center;
+	}	
 
 	.featured {
 		grid-template-columns: 1fr;
@@ -580,9 +587,9 @@ footer {
 
 }
 
-@media (max-width: 430px) {
+@media (max-width: 880px) {
 	.wrap {
-		width: min(100% - 28px, 430px);
+		width: min(100% - 32px, 400px);
 	}
 
 	.topbar {
@@ -607,6 +614,7 @@ footer {
 
 	.category-grid {
 		grid-template-columns: repeat(1, 1fr);
+		font-size: clamp(0.6rem, 0.7vw, 0.8rem);
 	}
 
 	.sub-category-grid {
