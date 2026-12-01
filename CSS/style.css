@@ -421,7 +421,8 @@ h2 {
 	min-height: 300px;
 	display: grid;
 	place-items: center;
-	background: radial-gradient(circle at 50% 45%, #e8c996 0 15%, transparent 15.5%), linear-gradient(135deg, #aec3a1, #dce5cc);
+	background: radial-gradient(circle at 50% 45%, #e8c996 0 15%, transparent 15.5%), 
+	linear-gradient(135deg, #aec3a1, #dce5cc);
 	font-size: 5rem;
 }
 
@@ -514,6 +515,14 @@ footer {
 	gap: 16px;
 }
 
+/***********************************************************************/
+/*                                                                     */
+/*					Responsive Design                                  */
+/*                                                                     */
+/***********************************************************************/
+
+/***********************************************************************/
+
 @media (max-width: 1340px) {
 	.topbar {
 		min-height: 72px;
@@ -587,6 +596,8 @@ footer {
 
 }
 
+/***********************************************************************/
+
 @media (max-width: 880px) {
 	.wrap {
 		width: min(100% - 32px, 400px);
@@ -601,7 +612,18 @@ footer {
 	}
 
 	nav {
+	gap: 8px;
+	}
+
+	.menu ul {
+		display: flex;
+		flex-direction: column;
 		gap: 8px;
+	}
+
+	#chi-siamo,
+	#newsletter {
+		display: none;
 	}
 
 	nav a:first-child {
