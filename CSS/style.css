@@ -15,14 +15,33 @@
 html {
 	scroll-behavior: smooth;
 	font-size: 16px; /* Sets the root font size */
+	margin:0;
+	padding:0;
 
 }
 
 body {
 	margin: 0;
+	padding: 0;
+	border: 0;
 	color: var(--ink);
 	font-family: Verdana, Geneva, sans-serif;
 	line-height: 1.6;
+}
+
+
+}
+
+.iframe-wrapper {
+	    line-height: 0;
+		height: 100%;
+
+}
+
+header .iframe-wrapper iframe {
+	width: 100%;
+	/* height: 5.2rem; */
+	border: none;
 }
 
 a {
@@ -526,6 +545,9 @@ footer {
 @media (max-width: 1340px) {
 	.topbar {
 		min-height: 72px;
+	}
+	header .iframe-wrapper iframe {
+		height: 4.6rem;
 	}
 
 	.wrap {
