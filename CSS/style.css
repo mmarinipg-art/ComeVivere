@@ -311,7 +311,9 @@ h2 {
 .sub-category-grid {
     display: grid;
 	padding: 8px;
-    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-columns: repeat(3, 1fr); */
+	grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+
     grid-template-areas:
         "header-category header-category header-category"
         "content-category-1 content-category-2 content-category-3"
