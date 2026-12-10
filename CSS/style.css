@@ -110,6 +110,14 @@ nav.menu {
 	margin-left: auto;
 }
 
+nav.menu #myHamburgerMenu {
+  	display: none;
+}
+
+nav.menu #myHamburger {
+  	display: none;
+}
+
 nav.menu ul {
 	display: flex;
 	list-style: none;
@@ -637,7 +645,7 @@ footer {
 		width: min(100% - 32px, 1000px);
 	}
 
-	nav {
+	nav.menu {
 		gap: 13px;
 		font-size: .84rem;
 	}
@@ -710,34 +718,39 @@ footer {
 	.brand {
 		font-size: 1.55rem;
 	}
-
-	nav {
-	gap: 8px;
-	}
-
-	nav.menu {
-		display:flex;
-		flex-direction:row;
-		justify-content: space-between;		
-		width: 100%;
-	}
-
-	.menu ul {
+	
+	nav.menu #myHamburger {
+  		width: 48px;   /* contenitore più grande */
+  		height: 48px;
 		display: flex;
-		gap: 8px;
+		align-items: center;
+		justify-content: center;
+		font-size: 1.8rem;
 	}
 
-	#chi-siamo,
-	#newsletter {
-		display: none;
+	nav.menu #myHamburgerMenu {
+		display: none; /* Hidden for mobile but controlled by JavaScript */
+        position: absolute;
+        margin-top: 60px;
+        margin-left: -167px;
+        background-color: #f7f6ef;
+        padding: 16px;
+        text-align: right;
+        width: max-content;	
 	}
 
-	nav a:first-child {
-		display: none;
+	nav.menu #myHamburgerMenu a {
+		font-size: 1.2rem;
 	}
 
-	.nav-cta {
-		padding: 8px 11px;
+
+	nav.menu ul {
+			display: none; /* always hidden for mobile */
+		}
+
+
+	.nav.active {
+	display: block; /* Shown when active */
 	}
 
 	.category-grid {

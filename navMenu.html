@@ -7,6 +7,20 @@
 	<title>Come Vivere da uomini</title>
 	<link rel="stylesheet" href="CSS/style.css">
 	<link rel="shortcut icon" href="/favicon.ico" />
+        <script>
+        function hamburger_call() {
+            var x = document.getElementById("myHamburgerMenu");
+            if (x.style.display === "block") {
+                x.style.display = "none";
+            } else {
+                x.style.display = "block";
+            }
+        }
+    </script>
+
+</head>
+
+
 
 </head>
 <body>  
@@ -31,9 +45,22 @@
                     <li id="chi-siamo"><a href="/index.html#chi-siamo" target="_parent"><h3>Il progetto</h3></a></li>
                <!-- <li id="newsletter"><a class="nav-cta" href="/index.html#newsletter" target="_parent    ">La newsletter</a></li> -->
                 </ul>
+                <!-- hamburger_call() -->
+                <div id="myHamburgerMenu">
+                            <a href="/EssereAttivi/essereAttivi.html" target="_parent">     <h3>Essere Attivi</h3>  </a>
+                            <a href="/Riposare/riposare.html" target="_parent">             <h3>Riposare</h3>       </a>
+                            <a href="/Mangiare/mangiare.html" target="_parent">             <h3>Mangiare</h3>       </a>
+                            <a href="/Relazionarsi/relazionarsi.html" target="_parent">     <h3>Relazionarsi</h3>   </a>
+                            <a href="/Educare/educare.html" target="_parent">               <h3>Educare</h3>        </a>
+                            <a href="/StareInSalute/stareInSalute.html" target="_parent">   <h3>Stare in salute</h3></a>
+                </div>
+                <!-- <a href="javascript:void(0);" id="myHamburger" document.querySelector('#hamburger').addEventListener('click', hamburger_call());">☰</a> -->
+                <a href="javascript:void(0);" id="myHamburger" onclick="hamburger_call();">☰</a>
             </nav>
+
         </div>
     </div>
+
 </body>
 </html>  
 
