@@ -692,10 +692,6 @@ footer {
 		padding: 28px;
 	}
 
-	section {
-		padding: 52px 0;
-	}
-
 	.section-heading {
 		align-items: start;
 		flex-direction: column;
