@@ -12,13 +12,6 @@
 <body>
 	<header>
 		<div id="nav-container"></div>
-		<script>
-			fetch('/navMenu.html')
-    			.then(response => response.text())
-    			.then(data => {
-        		document.getElementById('nav-container').innerHTML = data;
-    			});
-		</script>
 	</header>
 	<main id="home">
 		<div class="wrap hero">
@@ -60,5 +53,6 @@
 	<footer>
 		<div class="wrap footer-inner"><a class="brand" href="../../index.html">Come<span>Vivere</span></a><span>© 2025 Come Vivere, teoria e pratica dello stile di vita</span></div>
 	</footer>
+	<script src="/JS/navMenu.js" defer></script>
 </body>
 </html>
