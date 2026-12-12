@@ -29,9 +29,9 @@ function generaBreadcrumb() {
             .replace(/([a-z])([A-Z])/g, '$1 $2')
             .replace(/-/g, ' ');
 
-        html += '<span class="breadcrumb-separator">/</span>';
+        html += '<span class="breadcrumb-separator" aria-hidden="true">/</span>';
         if (index === pathArray.length - 1) {
-            html += `<span>${label}</span>`;
+            html += `<span aria-current="page">${label}</span>`;
         } else if (segment.toLowerCase() === 'articoli') {
             html += `<span>${label}</span>`;
         } else {

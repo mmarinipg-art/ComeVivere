@@ -163,10 +163,12 @@ li.dropdown {
 .dropdown-content {
 	display: none;
 	position: absolute;
-	width: 100%;
+	min-width: 190px;
+	width: max-content;
 	top: 100%;          /* Appare subito sotto il genitore */
   	left: 0;            /* Allineato a sinistra con il genitore */
 	background-color: rgb(32, 53, 45, 0.85); /* #20352d */
+	z-index: 20;
 }
 
 .dropdown-content a {
@@ -179,7 +181,41 @@ li.dropdown {
 	color: #20352d;
 }
 
-.dropdown:hover .dropdown-content {
+.dropdown-submenu {
+	position: relative;
+}
+
+.dropdown-submenu > a {
+	position: relative;
+	padding-right: 32px;
+}
+
+.dropdown-submenu > a::after {
+	content: "‹";
+	position: absolute;
+	top: 50%;
+	right: 12px;
+	transform: translateY(-50%);
+}
+
+.dropdown-submenu-content {
+	display: none;
+	position: absolute;
+	top: 0;
+	right: 100%;
+	min-width: 190px;
+	width: max-content;
+	background-color: #7bc2b8;
+	z-index: 21;
+}
+
+.dropdown-submenu:hover > .dropdown-submenu-content,
+.dropdown-submenu:focus-within > .dropdown-submenu-content {
+	display: block;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
 	display: block;
 	background-color: #7bc2b8; /* #7bc2b8 */
 	
@@ -788,11 +824,30 @@ footer {
         background-color: #f7f6ef;
         padding: 16px;
         text-align: right;
-        width: max-content;	
+        width: max-content;
+		max-height: calc(100vh - 100px);
+		overflow-y: auto;
+		z-index: 20;
 	}
 
 	nav.menu #myHamburgerMenu a {
 		font-size: 1.2rem;
+	}
+
+	.mobile-submenu {
+		display: flex;
+		flex-direction: column;
+		margin: -4px 0 8px;
+	}
+
+	.mobile-submenu a {
+		display: block;
+		padding: 4px 12px;
+		text-align: right;
+	}
+
+	.mobile-submenu .mobile-submenu-link {
+		padding-right: 28px;
 	}
 
 
