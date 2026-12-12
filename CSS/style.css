@@ -498,12 +498,22 @@ h2 {
 	box-shadow: 0 12px 30px #20352d12;
 }
 
+.articles ul {
+	list-style-type: none
+}
+
+
 .articles ul li {
   border: 1px solid #ddd; /* Add a thin border to each list item */
   margin-top: -1px; /* Prevent double borders */
   background-color: #f6f6f6; /* Add a grey background color */
   padding: 12px; /* Add some padding */
 }
+
+.articles ul li a{
+  background: #f6f6f6;
+}
+
 .icon {
 	width: 46px;
 	height: 46px;
