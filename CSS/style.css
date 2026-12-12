@@ -498,6 +498,42 @@ h2 {
 	box-shadow: 0 12px 30px #20352d12;
 }
 
+
+ul.breadcrumb {
+  padding: 10px 16px;
+  list-style: none;
+  background-color: #eee;
+}
+ul.breadcrumb li {
+  display: inline;
+  font-size: 18px;
+}
+ul.breadcrumb li+li:before {
+  padding: 8px;
+  color: black;
+  content: "/\00a0";
+}
+ul.breadcrumb li a {
+  color: #0275d8;
+  text-decoration: none;
+}
+ul.breadcrumb li a:hover {
+  color: #01447e;
+  text-decoration: underline;
+}
+
+#breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.breadcrumb-separator {
+  margin: 0;
+}
+
+
+
 .articles ul {
 	list-style-type: none
 }
@@ -709,7 +745,7 @@ footer {
 	}
 
 	section {
-		padding: 52px 0;
+		padding: 0 0;
 	}
 
 	.section-heading {
