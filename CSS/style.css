@@ -58,7 +58,6 @@ article a {
 
 .wrap a {
 	padding: 0;
-	background: none;
 }
 
 header {
@@ -156,7 +155,7 @@ nav.menu ul li:hover > a {
 	color: #20352d;
 }
 
-li a, .dropdown-menu-title {
+.dropdown-menu-title {
 	display: inline-block;
 	padding: 16px 4px;
 	text-align: center;
@@ -217,6 +216,10 @@ li.dropdown {
 	width: max-content;
 	background-color: #7bc2b8;
 	z-index: 21;
+}
+
+.dropdown-submenu-content a {
+	font-weight: 700;
 }
 
 .dropdown-submenu:hover > .dropdown-submenu-content,
