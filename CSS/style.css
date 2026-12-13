@@ -46,9 +46,19 @@ a {
 	text-decoration: none;
 }
 
+article a {
+	color: #0f7428;
+	text-decoration: underline;
+}
+
 .wrap {
 	width: min(2400px, calc(100% - 40px));
 	margin-inline: auto;
+}
+
+.wrap a {
+	padding: 0;
+	background: none;
 }
 
 header {
