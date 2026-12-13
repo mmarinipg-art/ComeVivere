@@ -12,7 +12,7 @@ function generaBreadcrumb() {
 
         const target = document.querySelector('.section-heading') || document.querySelector('main');
         if (target) {
-            target.insertAdjacentElement('afterend', container);
+            target.insertAdjacentElement('beforebegin', container);
         } else {
             document.body.insertBefore(container, document.body.firstChild);
         }
